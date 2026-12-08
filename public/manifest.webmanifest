@@ -1,7 +1,7 @@
 {
   "id": "./",
-  "name": "Fixkosten – monatliche Ausgaben",
-  "short_name": "Fixkosten",
+  "name": "ParkplatzPlaner",
+  "short_name": "ParkplatzPlaner",
   "description": "Verwalte deine monatlichen Fixkosten – offline und lokal auf deinem Gerät.",
   "lang": "de",
   "start_url": "./",

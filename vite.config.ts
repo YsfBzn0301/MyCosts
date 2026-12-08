@@ -20,7 +20,7 @@ export default defineConfig(({ mode }) => {
           if (!beta) return;
           const m = JSON.parse(readFileSync('public/manifest.webmanifest', 'utf-8'));
           m.name = `${m.name} (Beta)`;
-          m.short_name = 'Fixkosten Beta';
+          m.short_name = 'ParkplatzPlaner Beta';
           this.emitFile({ type: 'asset', fileName: 'manifest.webmanifest', source: JSON.stringify(m, null, 2) });
         },
       },

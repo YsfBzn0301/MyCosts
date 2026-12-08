@@ -11,7 +11,7 @@ export function Logo({ animated = false, className }: Props) {
   const anim = (delay: number) =>
     animated ? { className: 'logo-bar', style: { '--d': `${delay}ms` } as CSSProperties } : {};
   return (
-    <svg viewBox="0 0 512 512" className={className} role="img" aria-label="Fixkosten & Sparen">
+    <svg viewBox="0 0 512 512" className={className} role="img" aria-label="ParkplatzPlaner">
       <rect width="512" height="512" rx="112" fill="#2f6a58" />
       <rect x="120" y="310" width="64" height="90" rx="32" fill="#bfd9cc" {...anim(120)} />
       <rect x="210" y="250" width="64" height="150" rx="32" fill="#dcebe4" {...anim(260)} />

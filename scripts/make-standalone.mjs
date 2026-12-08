@@ -15,5 +15,5 @@ html = html
   .replace(/<link rel="apple-touch-icon"[^>]*>/, `<link rel="icon" href="data:image/png;base64,${icon}" />`);
 
 mkdirSync(new URL('../release/', import.meta.url), { recursive: true });
-writeFileSync(new URL('../release/Fixkosten-Beta.html', import.meta.url), html);
-console.log('release/Fixkosten-Beta.html', (html.length / 1024).toFixed(0), 'kB');
+writeFileSync(new URL('../release/ParkplatzPlaner-Beta.html', import.meta.url), html);
+console.log('release/ParkplatzPlaner-Beta.html', (html.length / 1024).toFixed(0), 'kB');
