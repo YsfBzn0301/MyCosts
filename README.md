@@ -92,3 +92,8 @@ Unterpfad automatisch über `VITE_BASE`.
 pip install pillow
 python3 scripts/make-icons.py
 ```
+
+## Beta-Version
+
+`npm run build:beta` (oder `npm run dev:beta`) baut die App im Beta-Look: Beta-Abzeichen am Titel,
+Hinweisbanner, Seitentitel und App-Name mit „Beta“. Der normale `npm run build` bleibt unverändert.

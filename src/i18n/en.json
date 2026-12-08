@@ -268,5 +268,7 @@
   "quick.errAmount": "I can't find an amount. For example: “Rent 850”.",
   "quick.errName": "I can't find a name. For example: “Electricity 56.61”.",
   "quick.errYearly": "Please add yearly items with “+ Item”, where you choose the month.",
-  "quick.noteDay": "No day found, so the 1st of the month is used. You can change it later."
+  "quick.noteDay": "No day found, so the 1st of the month is used. You can change it later.",
+  "beta.badge": "Beta",
+  "beta.notice": "Beta version: features and layout may still change. Export your data regularly."
 }

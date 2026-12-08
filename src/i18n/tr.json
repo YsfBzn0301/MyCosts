@@ -268,5 +268,7 @@
   "quick.errAmount": "Bir tutar bulamadım. Örneğin: „Kira 850“.",
   "quick.errName": "Bir ad bulamadım. Örneğin: „Elektrik 56,61“.",
   "quick.errYearly": "Yıllık kalemleri „+ Kalem“ ile ekle, orada ayı seçersin.",
-  "quick.noteDay": "Gün bulunamadı, bu yüzden ayın 1. günü kullanıldı. Sonradan değiştirebilirsin."
+  "quick.noteDay": "Gün bulunamadı, bu yüzden ayın 1. günü kullanıldı. Sonradan değiştirebilirsin.",
+  "beta.badge": "Beta",
+  "beta.notice": "Beta sürümü: özellikler ve görünüm değişebilir. Verilerini düzenli olarak dışa aktar."
 }

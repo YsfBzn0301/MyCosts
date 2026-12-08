@@ -29,6 +29,7 @@ import { DashboardPage } from './pages/DashboardPage';
 import { FixedPage } from './pages/FixedPage';
 import { AssetsPage } from './pages/AssetsPage';
 import { SettingsPage } from './pages/SettingsPage';
+import { IS_BETA } from './domain/beta';
 import { primaryButton } from './components/fieldStyles';
 import type { ListItem } from './components/CostList';
 
@@ -227,7 +228,14 @@ function Shell({ prefs }: { prefs: ReturnType<typeof usePrefs> }) {
         <div className="flex items-center gap-3">
           <Logo className="h-10 w-10 shrink-0" />
           <div>
-            <h1 className="text-lg font-semibold tracking-tight">{t('app.title')}</h1>
+            <h1 className="flex items-center gap-2 text-lg font-semibold tracking-tight">
+              {t('app.title')}
+              {IS_BETA && (
+                <span className="rounded-full border border-warm/40 bg-warm/10 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-warm">
+                  {t('beta.badge')}
+                </span>
+              )}
+            </h1>
             <p className="text-xs text-muted">{t('app.subtitle')}</p>
           </div>
         </div>
@@ -244,6 +252,7 @@ function Shell({ prefs }: { prefs: ReturnType<typeof usePrefs> }) {
       </header>
 
       <div className="mt-4 space-y-2 text-sm">
+        {IS_BETA && <p role="note" className="rounded-2xl border border-dashed border-warm/50 px-4 py-2 text-xs text-warm">{t('beta.notice')}</p>}
         {!online && <p role="status" className="text-warm">{t('app.offline')}</p>}
         {storageFailed && <p role="alert" className="text-danger">{t('app.storageBlocked')}</p>}
         {notice && <p role="status" className="animate-pop rounded-2xl bg-accent-soft px-4 py-2 text-accent">{notice}</p>}
