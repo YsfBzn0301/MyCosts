@@ -97,3 +97,6 @@ python3 scripts/make-icons.py
 
 `npm run build:beta` (oder `npm run dev:beta`) baut die App im Beta-Look: Beta-Abzeichen am Titel,
 Hinweisbanner, Seitentitel und App-Name mit „Beta“. Der normale `npm run build` bleibt unverändert.
+
+`npm run build:standalone` erzeugt zusätzlich `release/Fixkosten-Beta.html`: eine einzelne Datei, die
+ohne Server per Doppelklick offline läuft (kein GitHub Pages nötig).
